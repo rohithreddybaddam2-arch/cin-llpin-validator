@@ -18,6 +18,22 @@ https://cin-llpin-validator.vercel.app/
 - Search and filtering.
 - CSV export.
 - Responsive dashboard interface.
+## 📸 Project Screenshots
+
+### 1. Company Details
+![Companies](./Campanies.png)
+
+### 2. Dashboard Overview
+![Dashboard Overview](./DashBoard%20Overview.png)
+
+### 3. LLP Records
+![LLPs](./LLP'S.png)
+
+### 4. Reports
+![Reports](./Reports.png)
+
+### 5. Validation Results
+![Validation Results](./validation%20results.png)
 
 ## CIN Format
 
